@@ -1,4 +1,5 @@
 {
+  "$schema": "../../../share/manifest.schema.json",
   "version": "0.1.0",
   "content": {
     "index": "./index.mdx",

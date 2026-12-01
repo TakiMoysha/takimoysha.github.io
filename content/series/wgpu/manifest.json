@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../share/manifest.schema.json",
+  "version": "0.1.2",
+  "content": {
+    "index": "./index.mdx",
+    "chapters": [
+      {
+        "title": "notes",
+        "files": ["./notes/*.mdx"]
+      }
+    ]
+  }
+}

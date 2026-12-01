@@ -188,6 +188,12 @@ body {
   color: var(--color-neutral-content);
 }
 
+/* слой фонового паттерна, который двигается за курсором (см. BackgroundParallax.vue) */
+.parallax-layer {
+  background-repeat: repeat;
+  background-position: center;
+}
+
 ::-webkit-scrollbar {
   width: 6px;
 }
