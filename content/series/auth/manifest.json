@@ -1,0 +1,12 @@
+{
+  "$schema": "../../../share/manifest.schema.json",
+  "version": "0.1.0",
+  "title": "Authentication & Authorization",
+  "references": ["https://copenhagen.pilcrowonpaper.com/sessions"],
+  "content": {
+    "index": "./index.mdx",
+    "chapters": [
+      { "files": ["./simple-pipeline-for-asset-server.mdx"] }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../share/manifest.schema.json",
+  "version": "0.1.0",
+  "title": "Chrome Devtools",
+  "references": ["https://devtoolstips.org/"],
+  "content": {
+    "index": "./index.mdx",
+    "chapters": [
+      {
+        "files": ["./web-server-to-test-local-files.mdx"]
+      },
+      {
+        "files": ["./how-logging-with-contex.mdx"]
+      }
+    ]
+  }
+}
